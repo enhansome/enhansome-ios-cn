@@ -21,7 +21,7 @@
                 "open_issues": 9,
                 "owner": "AudioKit",
                 "repo": "AudioKit",
-                "stars": 11515,
+                "stars": 11518,
                 "topics": [
                   "audio",
                   "audiokit",
@@ -274,7 +274,7 @@
                 "open_issues": 0,
                 "owner": "intuit",
                 "repo": "AnimationEngine",
-                "stars": 1046,
+                "stars": 1047,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -295,7 +295,7 @@
                 "open_issues": 0,
                 "owner": "jzau",
                 "repo": "awesome-ios-animation",
-                "stars": 891,
+                "stars": 892,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -543,7 +543,7 @@
                 "open_issues": 1,
                 "owner": "PhilJay",
                 "repo": "MPAndroidChart",
-                "stars": 38185,
+                "stars": 38186,
                 "topics": [
                   "android",
                   "chart",
@@ -1080,10 +1080,10 @@
                 "language": "Objective-C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-27T01:17:57Z",
-                "open_issues": 500,
+                "open_issues": 501,
                 "owner": "realm",
                 "repo": "realm-swift",
-                "stars": 16604,
+                "stars": 16605,
                 "topics": [
                   "database",
                   "ios",
@@ -1836,7 +1836,7 @@
                 "open_issues": 43,
                 "owner": "BoltsFramework",
                 "repo": "Bolts-ObjC",
-                "stars": 5612,
+                "stars": 5611,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -1966,7 +1966,7 @@
                 "open_issues": 140,
                 "owner": "SwiftyJSON",
                 "repo": "SwiftyJSON",
-                "stars": 22919,
+                "stars": 22921,
                 "topics": [
                   "carthage",
                   "cocoapods",
@@ -1998,7 +1998,7 @@
                 "open_issues": 0,
                 "owner": "Mantle",
                 "repo": "Mantle",
-                "stars": 11233,
+                "stars": 11232,
                 "topics": [
                   "boilerplate",
                   "json",
@@ -2396,7 +2396,7 @@
                 "open_issues": 64,
                 "owner": "robb",
                 "repo": "Cartography",
-                "stars": 7313,
+                "stars": 7312,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -2508,7 +2508,7 @@
                 "open_issues": 6,
                 "owner": "CocoaLumberjack",
                 "repo": "CocoaLumberjack",
-                "stars": 13330,
+                "stars": 13332,
                 "topics": [
                   "carthage",
                   "cocoalumberjack",
@@ -2776,7 +2776,7 @@
                     "open_issues": 139,
                     "owner": "SDWebImage",
                     "repo": "SDWebImage",
-                    "stars": 25610,
+                    "stars": 25611,
                     "topics": [
                       "cache",
                       "carthage",
@@ -2814,7 +2814,7 @@
                     "open_issues": 1000,
                     "owner": "BradLarson",
                     "repo": "GPUImage",
-                    "stars": 20275,
+                    "stars": 20274,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:28:54.031Z"
@@ -3482,8 +3482,8 @@
                 "id": 22458259,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-27T13:14:46Z",
-                "open_issues": 45,
+                "last_commit": "2026-12-01T05:53:12Z",
+                "open_issues": 44,
                 "owner": "Alamofire",
                 "repo": "Alamofire",
                 "stars": 42400,
@@ -3523,7 +3523,7 @@
                 "open_issues": 101,
                 "owner": "AFNetworking",
                 "repo": "AFNetworking",
-                "stars": 33313,
+                "stars": 33312,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -3586,7 +3586,7 @@
                 "open_issues": 90,
                 "owner": "ashleymills",
                 "repo": "Reachability.swift",
-                "stars": 7961,
+                "stars": 7959,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -4435,7 +4435,7 @@
                 "open_issues": 21,
                 "owner": "ealeksandrov",
                 "repo": "EAIntroView",
-                "stars": 3716,
+                "stars": 3715,
                 "topics": [
                   "demo",
                   "intro",
@@ -4698,7 +4698,7 @@
                 "open_issues": 13,
                 "owner": "hackiftekhar",
                 "repo": "IQKeyboardManager",
-                "stars": 16621,
+                "stars": 16622,
                 "topics": [
                   "iqkeyboardmanager",
                   "keyboard",
@@ -4746,7 +4746,7 @@
                 "open_issues": 66,
                 "owner": "vicc",
                 "repo": "chameleon",
-                "stars": 12284,
+                "stars": 12285,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -4767,7 +4767,7 @@
                 "open_issues": 400,
                 "owner": "nicklockwood",
                 "repo": "iCarousel",
-                "stars": 12080,
+                "stars": 12081,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -4850,7 +4850,7 @@
                 "open_issues": 1,
                 "owner": "ninjaprox",
                 "repo": "NVActivityIndicatorView",
-                "stars": 10713,
+                "stars": 10714,
                 "topics": [
                   "animation",
                   "carthage",
@@ -4886,7 +4886,7 @@
                 "open_issues": 79,
                 "owner": "slackhq",
                 "repo": "SlackTextViewController",
-                "stars": 8241,
+                "stars": 8240,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -5158,7 +5158,7 @@
                 "open_issues": 348,
                 "owner": "John-Lluch",
                 "repo": "SWRevealViewController",
-                "stars": 4467,
+                "stars": 4466,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -5920,7 +5920,7 @@
                 "open_issues": 59,
                 "owner": "kciter",
                 "repo": "Floaty",
-                "stars": 1578,
+                "stars": 1577,
                 "topics": [
                   "floatingactionbutton",
                   "swift",
@@ -6634,7 +6634,7 @@
                 "open_issues": 0,
                 "owner": "Yalantis",
                 "repo": "EatFit",
-                "stars": 645,
+                "stars": 642,
                 "topics": [
                   "animation",
                   "carthage",
@@ -7666,7 +7666,7 @@
                 "open_issues": 190,
                 "owner": "facebookincubator",
                 "repo": "SocketRocket",
-                "stars": 9596,
+                "stars": 9597,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -7694,7 +7694,7 @@
                 "open_issues": 525,
                 "owner": "realm",
                 "repo": "SwiftLint",
-                "stars": 19806,
+                "stars": 19809,
                 "topics": [
                   "code-quality",
                   "hacktoberfest",
@@ -8642,11 +8642,11 @@
             "id": 7077690,
             "language": "Objective-C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T16:36:10Z",
-            "open_issues": 407,
+            "last_commit": "2026-12-01T09:07:25Z",
+            "open_issues": 408,
             "owner": "darlinghq",
             "repo": "darling",
-            "stars": 13860,
+            "stars": 13871,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:54.031Z"
@@ -9304,7 +9304,7 @@
             "open_issues": 160,
             "owner": "SwiftGen",
             "repo": "SwiftGen",
-            "stars": 9545,
+            "stars": 9546,
             "topics": [
               "code-generator",
               "ios",
@@ -9601,11 +9601,11 @@
             "id": 27442967,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-30T00:23:11Z",
-            "open_issues": 570,
+            "last_commit": "2026-12-01T06:15:04Z",
+            "open_issues": 551,
             "owner": "fastlane",
             "repo": "fastlane",
-            "stars": 42541,
+            "stars": 42542,
             "topics": [
               "android",
               "apps",
@@ -9725,8 +9725,8 @@
                 "id": 6656911,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:01:13Z",
-                "open_issues": 339,
+                "last_commit": "2026-12-01T05:33:37Z",
+                "open_issues": 341,
                 "owner": "stripe",
                 "repo": "stripe-ios",
                 "stars": 2580,
@@ -9907,8 +9907,8 @@
                 "id": 33955225,
                 "language": "Swift",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T14:14:38Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-30T15:21:18Z",
+                "open_issues": 10,
                 "owner": "box",
                 "repo": "box-ios-sdk",
                 "stars": 130,
@@ -10193,7 +10193,7 @@
                 "open_issues": 66,
                 "owner": "vicc",
                 "repo": "chameleon",
-                "stars": 12284,
+                "stars": 12285,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:28:54.031Z"
@@ -10300,7 +10300,7 @@
                 "language": "Objective-C",
                 "license": null,
                 "last_commit": "2016-03-22T12:29:27Z",
-                "open_issues": 43,
+                "open_issues": 42,
                 "owner": "omz",
                 "repo": "ColorSense-for-Xcode",
                 "stars": 2772,
@@ -11151,7 +11151,7 @@
             "open_issues": 15,
             "owner": "kodecocodes",
             "repo": "swift-style-guide",
-            "stars": 13138,
+            "stars": 13139,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:54.031Z"
@@ -11172,7 +11172,7 @@
             "open_issues": 22,
             "owner": "futurice",
             "repo": "ios-good-practices",
-            "stars": 10978,
+            "stars": 10977,
             "topics": [
               "apple",
               "architecture",
@@ -11364,11 +11364,11 @@
             "id": 29887499,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-30T02:44:31Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-01T04:03:21Z",
+            "open_issues": 7,
             "owner": "dkhamsing",
             "repo": "open-source-ios-apps",
-            "stars": 53545,
+            "stars": 53574,
             "topics": [
               "app",
               "apple",
@@ -11407,10 +11407,10 @@
             "language": "Ruby",
             "license": null,
             "last_commit": "2024-06-02T22:46:41Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33816,
+            "stars": 33819,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:54.031Z"
@@ -11431,7 +11431,7 @@
             "open_issues": 11,
             "owner": "cjwirth",
             "repo": "awesome-ios-ui",
-            "stars": 11232,
+            "stars": 11233,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:54.031Z"
@@ -11452,7 +11452,7 @@
             "open_issues": 0,
             "owner": "v5tech",
             "repo": "awesome-ios-animation",
-            "stars": 5480,
+            "stars": 5481,
             "topics": [
               "animations",
               "ios-animation",
@@ -11571,10 +11571,10 @@
                 "language": "Ruby",
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-11T14:39:24Z",
-                "open_issues": 28,
+                "open_issues": 30,
                 "owner": "matteocrippa",
                 "repo": "awesome-swift",
-                "stars": 26408,
+                "stars": 26407,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -11606,10 +11606,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-04-12T14:34:57Z",
-                "open_issues": 119,
+                "open_issues": 118,
                 "owner": "Wolg",
                 "repo": "awesome-swift",
-                "stars": 5908,
+                "stars": 5909,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -11629,7 +11629,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:45:40.301Z",
+    "last_updated": "2026-12-01T09:58:59.397Z",
     "original_repository_info": {
       "archived": false,
       "description": "iOS 资源大全中文版，内容包括：框架、组件、测试、Apple Store、SDK、XCode、网站、书籍等",
@@ -11641,7 +11641,7 @@
       "open_issues": 5,
       "owner": "jobbole",
       "repo": "awesome-ios-cn",
-      "stars": 4382,
+      "stars": 4381,
       "topics": []
     },
     "original_repository_sha": "5f2e1897205e26b05eed433f0d5c520c6e0dffff",
